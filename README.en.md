@@ -4,11 +4,11 @@
 
 Understand what takes up space before deciding what to remove. Ant Clean Mac brings cleanup, app management and process monitoring to Apple Silicon Macs.
 
-[Website](https://zimuai.top/) · [Pricing](https://zimuai.top/#pricing) · [Download v1.3.2](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg) · [What's new](https://zimuai.top/releases.html) · [Release notes](CHANGELOG.en.md) · [Report an issue](https://github.com/Barsminto/ant-clean-mac/issues)
+[Website](https://zimuai.top/) · [Pricing](https://zimuai.top/#pricing) · [What's new](https://zimuai.top/releases.html) · [Release notes](CHANGELOG.en.md) · [Report an issue](https://github.com/Barsminto/ant-clean-mac/issues)
 
 ## When it helps
 
-- Find caches, development leftovers and large files as disk space fills up.
+- Find caches, development leftovers and large folders as disk space fills up.
 - Sort an expanding app collection by size or usage information and inspect related files.
 - Manage startup items or investigate resource-heavy processes and port connections.
 - Review results locally and choose a cleanup scope rather than deleting blindly.
@@ -19,10 +19,13 @@ Understand what takes up space before deciding what to remove. Ant Clean Mac bri
 See available space, storage use, CPU, memory, battery and uptime, and open tools from the home screen. These are observations of current activity, not a promise of a fixed performance improvement after cleaning.
 
 ### Processes and ports
-Inspect resource usage, historical graphs, parent/child processes and network or port connections. You can terminate selected processes; termination or force termination may interrupt tasks and connections or discard unsaved work.
+Inspect per-process CPU and memory usage, historical graphs, parent/child processes and network or port connections. You can terminate selected processes; termination or force termination may interrupt tasks and connections or discard unsaved work.
 
 ### System junk
 Scan areas including system caches, app logs, Xcode and language-development leftovers. Review and select results before cleaning. Caches can be rebuilt, and development tools may later need to download or compile files again.
+
+### Disk analysis and large files
+Use folder lists and a treemap to see where space goes and drill down; filter large files from 50 MB and up. Review sizes and remove selected items without clearing every result. Confirm what a file is for first.
 
 ### App uninstallation
 Sort by size, recent installation or name, and inspect related configuration and leftover files. Installation dates depend on available file timestamps. Related-file detection is not guaranteed to be exhaustive or exclusive to one app.
@@ -30,24 +33,25 @@ Sort by size, recent installation or name, and inspect related configuration and
 ### Startup management
 Inspect LaunchAgents and LaunchDaemons and batch-enable, disable or remove items. Batch operations requiring elevated access combine administrator authorization requests. Changes can affect services; an unfamiliar item is not necessarily junk.
 
-### Large files
-Pick folders in a tree before scanning. Find files using thresholds such as 50 MB, 100 MB, 250 MB or 500 MB. Review sizes and remove selected items without clearing every result. Confirm what a file is for first.
-
 ### Privacy cleanup
 Review selected local browser traces, message attachments and related data. Confirm what you need to keep and quit relevant apps before cleaning. macOS access restrictions may prevent some files from being inspected or changed.
 
 ## Actual app screenshots
 
-These captures show the Chinese interface. Metrics reflect capture time. Tool screens are shown before scanning.
+These match the current website captures (2026-11-29) of the Chinese interface. Metrics reflect capture time.
 
-![System overview showing available space, status and quick tools](https://zimuai.top/assets/app-dashboard-20261121.webp)
+![System overview showing available space, CPU and memory, and tool shortcuts](https://zimuai.top/assets/app-dashboard-20261129.webp)
+
+![Process monitor with CPU and memory usage, graphs and port connections](https://zimuai.top/assets/app-processes-20261129.webp)
 
 <details>
-<summary>View system junk and large-file screens</summary>
+<summary>More tool screens</summary>
 
-![System junk scan scope before scanning](https://zimuai.top/assets/app-system-junk-20261121.webp)
+![System cleanup scan example](https://zimuai.top/assets/app-system-junk-20261129.webp)
 
-![Large-file size thresholds with no personal files shown](https://zimuai.top/assets/app-large-files-20261121.webp)
+![Disk analysis with folder list and treemap](https://zimuai.top/assets/app-disk-treemap-20261129.webp)
+
+![App uninstall sorted by size with related files](https://zimuai.top/assets/app-apps-20261129.webp)
 
 </details>
 
@@ -55,38 +59,31 @@ These captures show the Chinese interface. Metrics reflect capture time. Tool sc
 
 - Apple Silicon (M series), **arm64 only; Intel Macs are not supported**.
 - macOS 15 or later.
-- Current release: **1.3.2 (build 14)**. The interface supports Simplified Chinese and English. The sidebar shows the version and can open a newer download from the website. The full history is in the [release notes](CHANGELOG.en.md).
+- Current development release: **1.4.0 (build 15)**. The interface supports Simplified Chinese and English. The sidebar shows the version and in-app updates can fetch newer builds from the website. See [CHANGELOG.en.md](CHANGELOG.en.md) and the [website release notes](https://zimuai.top/releases.html).
 
 ## Release notes
 
-[CHANGELOG.en.md](CHANGELOG.en.md) records the changes from 1.0 through the current release. 1.3.2 (build 14) includes:
+[CHANGELOG.en.md](CHANGELOG.en.md) records changes from 1.0 onward. The [website release notes](https://zimuai.top/releases.html) list the latest entries. **1.4.0 (build 15)** includes:
 
-- Fixes in-app update checks that could incorrectly report you are on the latest version.
-- The website download link always serves the current public installer without requiring a page refresh.
-- Large files: tree scan scope with remembered selection, row-wide selection, parallel multi-volume scanning with stop.
-- View dependencies before deleting; move to Trash or delete permanently.
-- Signed, notarized installer from the [website](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg). This repository does not contain source code or the installer.
+- Sparkle in-app updates from the website feed.
+- License purchase and activation through Dodo Payments, up to 2 Macs per key.
+- Disk scans show staged progress for long-running jobs.
+- **3 free trial uses per tool** before purchase.
+
+This repository does not contain source code or installers. When downloads reopen, use the [website](https://zimuai.top/).
 
 ## Download and install
 
-1. [Download the official DMG](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg).
-2. Open it and drag **Ant Clean.app** to **Applications**.
-3. Launch from Applications. Start by reviewing status, choosing a scan scope and checking the results.
+The installer is being refined; the [website](https://zimuai.top/#download) has **downloads and checkout temporarily disabled**. Reopening will be announced on the [release notes page](https://zimuai.top/releases.html).
 
-This release is **Developer ID Application signed**, uses Hardened Runtime and a secure timestamp, and is **Apple notarized**. The DMG has a stapled notarization ticket. Signing and notarization do not guarantee that software has no defects.
+Previously published arm64 builds are **Developer ID Application signed**, use Hardened Runtime and a secure timestamp, and are **Apple notarized**. Signing and notarization do not guarantee that software has no defects.
 
-To verify your download, obtain [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) and run:
-
-```bash
-shasum -a 256 https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg
-```
-
-Compare the output with SHA256SUMS from the same release, not a different version.
+When downloads return: open the DMG, drag **Ant Clean.app** to **Applications**, and launch from Applications. Start by reviewing status, choosing a scan scope and checking results. For checksums, use [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) for the matching release only.
 
 ## First use and permissions
 
 - Choose Chinese or English and adjust the monitoring interval in Settings.
-- Selected scans and cleanup run locally. Each tool includes **2 free trial uses** before purchase; activate a license in the app after checkout. Licenses are sold via [Dodo Payments](https://zimuai.top/#pricing) as a one-time purchase (**$19.99 / ¥128**), valid on up to **2 Macs**, with free feature updates included.
+- Selected scans and cleanup run locally. Each tool includes **3 free trial uses** before purchase; activate a license in the app after checkout. Licenses are sold via [Dodo Payments](https://zimuai.top/#pricing) as a one-time purchase (**$18.88 USD / ¥136**), valid on up to **2 Macs**, with free feature updates included. Website download and checkout open or close together.
 - macOS restricts access to some locations. Grant only permissions whose purpose you understand. Incomplete access can produce incomplete results; it does not prove files are absent.
 - System-level startup changes may show a macOS administrator prompt. Review the action first and never include administrator passwords in feedback.
 
@@ -99,10 +96,10 @@ Related files can be shared by other apps. Browser data, attachments and develop
 ## FAQ
 
 **How do I buy it? Is there a subscription?**  
-Purchase a one-time license on the [pricing page](https://zimuai.top/#pricing) through **Dodo Payments** (**$19.99 / ¥128**). There is **no auto-renewal**. Activate in the app after payment; one license covers up to **2 Macs** and includes free feature updates. Each tool offers **2 trial uses** before purchase.
+Purchase a one-time license on the [pricing page](https://zimuai.top/#pricing) through **Dodo Payments** (**$18.88 USD / ¥136**). There is **no auto-renewal**. Activate in the app after payment; one license covers up to **2 Macs** and includes free feature updates. Each tool offers **3 trial uses** before purchase. If the site shows checkout as temporarily closed, follow the on-page notice.
 
 **Does it need an internet connection?**  
-Local scanning, cleanup, monitoring and built-in legal reading do not require a constant connection. Checkout, license activation, GitHub and website links, downloads and feedback need network access. macOS may also perform its own security checks.
+Local scanning, cleanup, monitoring and built-in legal reading do not require a constant connection. Checkout, license activation, update checks, website/GitHub links and feedback need network access. macOS may also perform its own security checks.
 
 **Why can some files or startup items not be handled?**  
 System protection, access permissions, files in use or administrator authorization may limit actions. Review their purpose and permissions; do not lower system security just to clean files.
@@ -121,15 +118,16 @@ Do not post personal files, usernames/private paths, tokens, license keys, full 
 
 ## Buy a license
 
-- **Price**: $19.99 USD / ¥128, one-time purchase ([pricing](https://zimuai.top/#pricing))
+- **Price**: **$18.88 USD** / ¥136, one-time purchase ([pricing](https://zimuai.top/#pricing))
 - **Coverage**: up to 2 Macs; free feature updates included
-- **Trial**: 2 uses per tool before purchase
+- **Trial**: 3 uses per tool before purchase
 - **Checkout**: Dodo Payments; activate in the app after payment
+- **Status**: downloads and checkout may be disabled on the website while the installer is refined
 
 See [website release notes](https://zimuai.top/releases.html) and this repo’s [CHANGELOG.en.md](CHANGELOG.en.md) for version history. Stars, shares and [GitHub Issues](https://github.com/Barsminto/ant-clean-mac/issues) are always welcome.
 
 ## About this repository
 
-This repository hosts downloads and feedback, **not the client source code**. A paid license does not mean open source and does not grant redistribution or commercial rights that have not been expressly licensed.
+This repository is for **feedback and product information**, **not client source code**. Downloads and checkout live on the [website](https://zimuai.top/). The app is closed-source; a paid license does not mean open source and does not grant redistribution or commercial rights that have not been expressly licensed.
 
 © 2026 Ant Clean Mac. All rights reserved.

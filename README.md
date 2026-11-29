@@ -4,11 +4,11 @@
 
 看清占用，再决定清理什么。Ant Clean Mac 是面向 Apple Silicon 的 macOS 清理、应用管理与进程监控工具。
 
-[官方网站](https://zimuai.top/) · [定价与购买](https://zimuai.top/#pricing) · [下载 v1.3.2](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg) · [更新日志](https://zimuai.top/releases.html) · [发行说明](CHANGELOG.md) · [反馈问题](https://github.com/Barsminto/ant-clean-mac/issues)
+[官方网站](https://zimuai.top/) · [定价](https://zimuai.top/#pricing) · [更新日志](https://zimuai.top/releases.html) · [发行说明](CHANGELOG.md) · [反馈问题](https://github.com/Barsminto/ant-clean-mac/issues)
 
 ## 适合什么场景
 
-- 磁盘空间逐渐减少，想找出缓存、开发残留和大文件。
+- 磁盘空间逐渐减少，想找出缓存、开发残留和大文件夹。
 - 应用越装越多，需要按体积或使用记录整理，并检查关联文件。
 - 开机启动项难以管理，或需要了解高占用进程与端口连接。
 - 希望在本机查看扫描结果，自己选择清理范围，而不是盲目一键删除。
@@ -19,10 +19,13 @@
 查看可用空间、磁盘占用、CPU、内存、电池和已运行时间，并从首页进入各项工具。资源数字是实时观测值，不代表清理后能获得固定性能提升。
 
 ### 进程与端口
-查看进程资源占用、历史曲线、父子进程及网络/端口连接关系，可按需终止进程。结束或强制结束进程可能中断任务、网络连接并丢失未保存内容。
+查看每个进程的 CPU 与内存占用、历史曲线、父子进程及网络/端口连接关系，可按需终止进程。结束或强制结束进程可能中断任务、网络连接并丢失未保存内容。
 
 ### 系统垃圾
 扫描系统缓存、应用日志、Xcode 与多语言开发残留等范围。查看扫描结果后勾选清理；缓存可能重建，开发工具之后也可能需要重新下载或编译相关文件。
+
+### 磁盘分析与大文件
+用目录列表与矩形面积图看清各文件夹体积，逐层下钻定位大户；也可按 50 MB 等阈值筛选大文件。请先确认文件用途，不需要一次清空全部结果。
 
 ### 应用卸载
 按大小、最近安装或名称排序应用，检查关联配置与残留文件。安装时间依赖可用的文件时间；关联文件识别也不保证完整或仅由一个应用使用。
@@ -30,24 +33,25 @@
 ### 启动管理
 查看 LaunchAgents 与 LaunchDaemons，支持批量启用、停用与移除。需要权限的批量操作会合并请求管理员授权；操作可能影响系统服务，不能把未知启动项都当作垃圾。
 
-### 大文件查找
-扫描前可勾选目录树；使用 50 MB、100 MB、250 MB、500 MB 等阈值查找大体积文件，按大小查看并选择删除。请先确认文件用途，不需要一次清空全部结果。
-
 ### 隐私清理
 按所选范围整理浏览器痕迹与信息附件等本机数据。请确认账号、浏览记录或附件是否仍需保留，并在清理前退出相关应用；无法访问的文件可能受 macOS 权限限制。
 
 ## 真实界面
 
-以下为客户端中文界面实拍。指标仅为拍摄时状态，工具页为未扫描状态。
+以下为官网当前展示的客户端中文界面实拍（2026-11-29）。指标仅为拍摄时状态。
 
-![系统总览：可用空间、状态和快捷工具](https://zimuai.top/assets/app-dashboard-20261121.webp)
+![系统总览：可用空间、CPU 与内存状态，以及工具入口](https://zimuai.top/assets/app-dashboard-20261129.webp)
+
+![进程监控：CPU 与内存占用、走势曲线与端口连接](https://zimuai.top/assets/app-processes-20261129.webp)
 
 <details>
-<summary>查看系统垃圾与大文件界面</summary>
+<summary>查看更多工具界面</summary>
 
-![系统垃圾扫描范围，尚未扫描](https://zimuai.top/assets/app-system-junk-20261121.webp)
+![系统清理扫描结果示意](https://zimuai.top/assets/app-system-junk-20261129.webp)
 
-![大文件大小阈值设置，未展示个人文件](https://zimuai.top/assets/app-large-files-20261121.webp)
+![磁盘分析：目录列表与矩形面积图](https://zimuai.top/assets/app-disk-treemap-20261129.webp)
+
+![应用卸载：按占用空间排序与关联文件](https://zimuai.top/assets/app-apps-20261129.webp)
 
 </details>
 
@@ -55,38 +59,31 @@
 
 - Apple Silicon（M 系列），仅提供 arm64 安装包；**不支持 Intel Mac**。
 - macOS 15 或更新版本。
-- 当前版本：**1.3.2（build 14）**，界面支持简体中文和 English。侧边栏底部显示版本；有更高正式版时可以在应用内打开官网下载。完整版本记录见 [发行说明](CHANGELOG.md)。
+- 当前开发版本：**1.4.0（build 15）**，界面支持简体中文和 English。侧边栏底部显示版本；有更高正式版时可以在应用内检查更新或打开官网。完整版本记录见 [发行说明](CHANGELOG.md) 与[官网更新日志](https://zimuai.top/releases.html)。
 
 ## 发行说明
 
-[CHANGELOG.md](CHANGELOG.md) 记录从 1.0 到当前版本的变化。1.3.2（build 14）主要包括：
+[CHANGELOG.md](CHANGELOG.md) 记录从 1.0 起的版本变化。[官网更新日志](https://zimuai.top/releases.html) 含最新条目；当前主线 **1.4.0（build 15）** 主要包括：
 
-- 修复应用内检查更新可能误报已是最新版本。
-- 官网下载始终指向当前正式版（无需刷新页面也能下到最新包）。
-- 大文件：树形扫描范围、记住上次勾选；整行点选；多卷并行扫描与停止。
-- 删除前查看依赖，支持移入废纸篓或永久删除。
-- 安装包已签名并完成 Apple 公证，从[官网](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg)下载。本仓库不提供源码，也不附带安装包。
+- 应用内更新接入 Sparkle，可从官网拉取并安装新版本。
+- 许可证通过 Dodo Payments 购买与激活，支持绑定最多 2 台 Mac。
+- 磁盘扫描界面改为分阶段展示进度，长耗时扫描时更易跟进状态。
+- 每个工具在未购买前提供 3 次免费试用。
+
+本仓库不提供源码，也不托管安装包；恢复下载后请从[官网](https://zimuai.top/)获取。
 
 ## 下载与安装
 
-1. [下载正式 DMG](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg)。
-2. 打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**。
-3. 从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。
+安装包正在优化中，[官网](https://zimuai.top/#download) **暂时关闭下载与购买**；恢复后会在[更新日志](https://zimuai.top/releases.html)公布。
 
-该版本使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。DMG 已装订公证票据。签名和公证不等于保证软件永无缺陷。
+此前公开发布的 arm64 安装包使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。签名和公证不等于保证软件永无缺陷。
 
-需要校验下载时，可获取 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS)：
-
-```bash
-shasum -a 256 https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg
-```
-
-将输出与对应版本的 SHA256SUMS 比较；不要混用其他版本的校验值。
+恢复下载后的一般步骤：打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**，从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。需要校验下载时，可获取 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 并与对应版本比对；不要混用其他版本的校验值。
 
 ## 首次使用与权限
 
 - 在设置中选择中文或英文、调整监控采样间隔。
-- 文件扫描和清理按所选范围在本机进行。每个工具可先**免费试用 2 次**；购买许可证后在应用内激活。许可证通过 [Dodo Payments](https://zimuai.top/#pricing) 买断，**¥128 / $19.99**，授权最多 **2 台 Mac**，含后续免费功能更新。
+- 文件扫描和清理按所选范围在本机进行。每个工具可先**免费试用 3 次**；购买许可证后在应用内激活。许可证通过 [Dodo Payments](https://zimuai.top/#pricing) 买断，**¥136 / $18.88 USD**，授权最多 **2 台 Mac**，含后续免费功能更新（官网购买入口与官网下载同步开放/关闭）。
 - 某些目录受 macOS 文件访问权限限制；只在了解用途时授予必要权限。权限不足可能导致结果不完整，不表示文件不存在。
 - 系统级启动项操作可能弹出 macOS 管理员授权提示，请先核对操作。不要向反馈区提供管理员密码。
 
@@ -99,10 +96,10 @@ shasum -a 256 https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg
 ## 常见问题
 
 **如何购买？有订阅吗？**  
-在 [官网定价页](https://zimuai.top/#pricing) 通过 **Dodo Payments** 一次买断（¥128 / $19.99），**无自动续费**。付款后在应用内激活许可证；一份许可证可绑定最多 **2 台 Mac**，含后续免费功能更新。每个工具购买前可先试用 **2 次**。
+在 [官网定价页](https://zimuai.top/#pricing) 通过 **Dodo Payments** 一次买断（**¥136 / $18.88 USD**），**无自动续费**。付款后在应用内激活许可证；一份许可证可绑定最多 **2 台 Mac**，含后续免费功能更新。每个工具购买前可先试用 **3 次**。若官网显示购买暂时关闭，请以页面说明为准。
 
 **必须联网吗？**  
-本机扫描、清理、监控及内置法律阅读不依赖持续联网。购买与许可证激活、GitHub/官网链接、下载和反馈需要网络；macOS 也可能进行自身安全检查。
+本机扫描、清理、监控及内置法律阅读不依赖持续联网。购买与许可证激活、检查更新、官网/GitHub 链接与反馈需要网络；macOS 也可能进行自身安全检查。
 
 **为什么有些文件或启动项无法处理？**  
 可能受系统保护、访问权限、文件正在使用或管理员授权限制。先确认用途与权限，不建议为清理而降低系统安全设置。
@@ -121,15 +118,16 @@ shasum -a 256 https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg
 
 ## 购买许可证
 
-- **价格**：¥128 / $19.99 USD，一次买断（[定价页](https://zimuai.top/#pricing)）
+- **价格**：¥136 / **$18.88 USD**，一次买断（[定价页](https://zimuai.top/#pricing)）
 - **授权**：最多 2 台 Mac；含后续免费功能更新
-- **试用**：每个工具购买前可免费试用 2 次
+- **试用**：每个工具购买前可免费试用 3 次
 - **结账**：通过 Dodo Payments 安全支付，付款后在应用内激活
+- **状态**：安装包完善期间，官网可能暂时关闭下载与购买；恢复后以官网为准
 
 版本变化见 [官网更新日志](https://zimuai.top/releases.html) 与本仓库 [CHANGELOG.md](CHANGELOG.md)。欢迎 Star、分享或在 [GitHub Issues](https://github.com/Barsminto/ant-clean-mac/issues) 提出建议。
 
 ## 关于本仓库
 
-这是下载与反馈仓库，**不是客户端源码仓库**。付费许可证不等于开源，也不授予未明确许可的再分发或商用权利。
+本仓库用于**问题反馈与产品说明**，**不包含客户端源码**。正式下载与购买在[官网](https://zimuai.top/)。客户端为闭源软件；付费许可证不等于开源，也不授予未明确许可的再分发或商用权利。
 
 © 2026 Ant Clean Mac. All rights reserved.
