@@ -38,20 +38,20 @@ Review selected local browser traces, message attachments and related data. Conf
 
 ## Actual app screenshots
 
-These match the current website captures (2026-11-29) of the Chinese interface. Metrics reflect capture time.
+These match the current website captures (2026-11-29) of the **English** interface. Metrics reflect capture time.
 
-![System overview showing available space, CPU and memory, and tool shortcuts](https://zimuai.top/assets/app-dashboard-20261129.webp)
+![System overview showing available space, CPU and memory, and tool shortcuts](https://zimuai.top/assets/app-dashboard-en-20261129.webp)
 
-![Process monitor with CPU and memory usage, graphs and port connections](https://zimuai.top/assets/app-processes-20261129.webp)
+![Process monitor with CPU and memory usage, graphs and port connections](https://zimuai.top/assets/app-processes-en-20261129.webp)
 
 <details>
 <summary>More tool screens</summary>
 
-![System cleanup scan example](https://zimuai.top/assets/app-system-junk-20261129.webp)
+![System cleanup scan example](https://zimuai.top/assets/app-system-junk-en-20261129.webp)
 
-![Disk analysis with folder list and treemap](https://zimuai.top/assets/app-disk-treemap-20261129.webp)
+![Disk analysis with folder list and treemap](https://zimuai.top/assets/app-disk-treemap-en-20261129.webp)
 
-![App uninstall sorted by size with related files](https://zimuai.top/assets/app-apps-20261129.webp)
+![App uninstall sorted by size with related files](https://zimuai.top/assets/app-apps-en-20261129.webp)
 
 </details>
 
@@ -83,7 +83,7 @@ When downloads return: open the DMG, drag **Ant Clean.app** to **Applications**,
 ## First use and permissions
 
 - Choose Chinese or English and adjust the monitoring interval in Settings.
-- Selected scans and cleanup run locally. Each tool includes **3 free trial uses** before purchase; activate a license in the app after checkout. Licenses are sold via [Dodo Payments](https://zimuai.top/#pricing) as a one-time purchase (**$18.88 USD / ¥136**), valid on up to **2 Macs**, with free feature updates included. Website download and checkout open or close together.
+- Selected scans and cleanup run locally. Each tool includes **3 free trial uses** before purchase; activate a license in the app after checkout. Licenses are sold via [Dodo Payments](https://zimuai.top/#pricing) as a one-time purchase (**$18.88 USD**), valid on up to **2 Macs**, with free feature updates included. Website download and checkout open or close together.
 - macOS restricts access to some locations. Grant only permissions whose purpose you understand. Incomplete access can produce incomplete results; it does not prove files are absent.
 - System-level startup changes may show a macOS administrator prompt. Review the action first and never include administrator passwords in feedback.
 
@@ -96,7 +96,7 @@ Related files can be shared by other apps. Browser data, attachments and develop
 ## FAQ
 
 **How do I buy it? Is there a subscription?**  
-Purchase a one-time license on the [pricing page](https://zimuai.top/#pricing) through **Dodo Payments** (**$18.88 USD / ¥136**). There is **no auto-renewal**. Activate in the app after payment; one license covers up to **2 Macs** and includes free feature updates. Each tool offers **3 trial uses** before purchase. If the site shows checkout as temporarily closed, follow the on-page notice.
+Purchase a one-time license on the [pricing page](https://zimuai.top/#pricing) through **Dodo Payments** (**$18.88 USD**). There is **no auto-renewal**. Activate in the app after payment; one license covers up to **2 Macs** and includes free feature updates. Each tool offers **3 trial uses** before purchase. If the site shows checkout as temporarily closed, follow the on-page notice.
 
 **Does it need an internet connection?**  
 Local scanning, cleanup, monitoring and built-in legal reading do not require a constant connection. Checkout, license activation, update checks, website/GitHub links and feedback need network access. macOS may also perform its own security checks.
@@ -118,7 +118,7 @@ Do not post personal files, usernames/private paths, tokens, license keys, full 
 
 ## Buy a license
 
-- **Price**: **$18.88 USD** / ¥136, one-time purchase ([pricing](https://zimuai.top/#pricing))
+- **Price**: **$18.88 USD**, one-time purchase ([pricing](https://zimuai.top/#pricing))
 - **Coverage**: up to 2 Macs; free feature updates included
 - **Trial**: 3 uses per tool before purchase
 - **Checkout**: Dodo Payments; activate in the app after payment
