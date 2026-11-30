@@ -59,26 +59,21 @@
 
 - Apple Silicon（M 系列），仅提供 arm64 安装包；**不支持 Intel Mac**。
 - macOS 15 或更新版本。
-- 当前正式版本：**1.4.1（build 16）**，界面支持简体中文和 English。侧边栏底部显示版本；有更高正式版时可以在应用内检查更新或打开官网。完整版本记录见 [发行说明](CHANGELOG.md) 与[官网更新日志](https://zimuai.top/releases.html)。
+- 当前正式版本：**1.4.1（build 16）** — **首个公开商业发行版**。界面支持简体中文和 English。侧边栏底部显示版本；有更高正式版时可以在应用内检查更新或打开官网。版本记录见 [发行说明](CHANGELOG.md) 与[官网更新日志](https://zimuai.top/releases.html)。
 
 ## 发行说明
 
-[CHANGELOG.md](CHANGELOG.md) 记录从 1.0 起的版本变化。[官网更新日志](https://zimuai.top/releases.html) 含最新条目；当前主线 **1.4.1（build 16）** 在 1.4.0 基础上主要包括：
+[CHANGELOG.md](CHANGELOG.md) 从 **1.4.1** 起记录公开版本（更早 1.0–1.3.x 为预商业构建，已归档）。**1.4.1** 主要包括：
 
-- 修复 1.3.x 应用内「下载并安装」失败；Sparkle + JSON 双路径更新。
-
-**1.4.0（build 15）** 主要包括：
-
-- 应用内更新接入 Sparkle，可从官网拉取并安装新版本。
-- 许可证通过 Dodo Payments 购买与激活，支持绑定最多 2 台 Mac。
-- 磁盘扫描界面改为分阶段展示进度，长耗时扫描时更易跟进状态。
-- 每个工具在未购买前提供 3 次免费试用。
+- Sparkle + JSON 双路径应用内更新；Dodo Payments 许可证（最多 2 台 Mac，每工具 3 次试用）。
+- 磁盘分析、系统垃圾、应用卸载、启动项、隐私清理与进程监控等完整功能。
+- 修复旧版应用内「下载并安装」失败；统一发行包为 Ant Clean.app。
 
 本仓库不提供源码，也不托管安装包；请从[官网](https://zimuai.top/)下载当前正式版。
 
 ## 下载与安装
 
-当前正式版：**v1.4.1（build 16）**。在[官网下载区](https://zimuai.top/#download)获取 **Ant-Clean-Mac-latest-arm64.dmg**，或在 [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases) 查看发行资产。若你仍在 **1.3.2**，请用手动 DMG 覆盖安装（不支持应用内直跳 1.4.x）。
+当前正式版：**v1.4.1（build 16）**。在[官网下载区](https://zimuai.top/#download)获取 **Ant-Clean-Mac-latest-arm64.dmg**，或在 [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases) 查看发行资产。若你仍在 **1.3.x 或更早版本**，请从官网下载 DMG **手动覆盖安装一次**（无法应用内直接升级）。
 
 安装包使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。签名和公证不等于保证软件永无缺陷。
 
