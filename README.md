@@ -59,11 +59,15 @@
 
 - Apple Silicon（M 系列），仅提供 arm64 安装包；**不支持 Intel Mac**。
 - macOS 15 或更新版本。
-- 当前开发版本：**1.4.0（build 15）**，界面支持简体中文和 English。侧边栏底部显示版本；有更高正式版时可以在应用内检查更新或打开官网。完整版本记录见 [发行说明](CHANGELOG.md) 与[官网更新日志](https://zimuai.top/releases.html)。
+- 当前正式版本：**1.4.1（build 16）**，界面支持简体中文和 English。侧边栏底部显示版本；有更高正式版时可以在应用内检查更新或打开官网。完整版本记录见 [发行说明](CHANGELOG.md) 与[官网更新日志](https://zimuai.top/releases.html)。
 
 ## 发行说明
 
-[CHANGELOG.md](CHANGELOG.md) 记录从 1.0 起的版本变化。[官网更新日志](https://zimuai.top/releases.html) 含最新条目；当前主线 **1.4.0（build 15）** 主要包括：
+[CHANGELOG.md](CHANGELOG.md) 记录从 1.0 起的版本变化。[官网更新日志](https://zimuai.top/releases.html) 含最新条目；当前主线 **1.4.1（build 16）** 在 1.4.0 基础上主要包括：
+
+- 修复 1.3.x 应用内「下载并安装」失败；Sparkle + JSON 双路径更新。
+
+**1.4.0（build 15）** 主要包括：
 
 - 应用内更新接入 Sparkle，可从官网拉取并安装新版本。
 - 许可证通过 Dodo Payments 购买与激活，支持绑定最多 2 台 Mac。
@@ -74,13 +78,13 @@
 
 ## 下载与安装
 
-当前正式版：**v1.4.0（build 15）**。在[官网下载区](https://zimuai.top/#download)获取 arm64 安装包（`Ant-Clean-Mac-1.4.0-arm64.dmg`），或在 [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases) 查看发行资产。
+当前正式版：**v1.4.1（build 16）**。在[官网下载区](https://zimuai.top/#download)获取 **Ant-Clean-Mac-latest-arm64.dmg**，或在 [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases) 查看发行资产。若你仍在 **1.3.2**，请用手动 DMG 覆盖安装（不支持应用内直跳 1.4.x）。
 
 安装包使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。签名和公证不等于保证软件永无缺陷。
 
-一般步骤：打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**，从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。校验下载请使用 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 中与 **1.4.0** 对应的行。
+一般步骤：打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**，从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。校验下载请使用 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 中与 **1.4.1** 对应的行。
 
-SHA256（1.4.0）：`20151f65f21a6c95305bcc7be21c4799961174f3dbfd2f7bb2c5fa814f0515e7`
+SHA256（1.4.1 / latest）：`806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
 
 ## 首次使用与权限
 

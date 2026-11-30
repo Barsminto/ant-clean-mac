@@ -59,11 +59,11 @@ These match the current website captures (2026-11-29) of the **English** interfa
 
 - Apple Silicon (M series), **arm64 only; Intel Macs are not supported**.
 - macOS 15 or later.
-- Current development release: **1.4.0 (build 15)**. The interface supports Simplified Chinese and English. The sidebar shows the version and in-app updates can fetch newer builds from the website. See [CHANGELOG.en.md](CHANGELOG.en.md) and the [website release notes](https://zimuai.top/releases.html).
+- Current public release: **1.4.1 (build 16)**. The interface supports Simplified Chinese and English. The sidebar shows the version and in-app updates can fetch newer builds from the website. See [CHANGELOG.en.md](CHANGELOG.en.md) and the [website release notes](https://zimuai.top/releases.html).
 
 ## Release notes
 
-[CHANGELOG.en.md](CHANGELOG.en.md) records changes from 1.0 onward. The [website release notes](https://zimuai.top/releases.html) list the latest entries. **1.4.0 (build 15)** includes:
+[CHANGELOG.en.md](CHANGELOG.en.md) records changes from 1.0 onward. The [website release notes](https://zimuai.top/releases.html) list the latest entries. **1.4.1 (build 16)** fixes in-app install from 1.3.x and improves update discovery. **1.4.0 (build 15)** includes:
 
 - Sparkle in-app updates from the website feed.
 - License purchase and activation through Dodo Payments, up to 2 Macs per key.
@@ -74,13 +74,13 @@ This repository does not contain source code or installers. Download the current
 
 ## Download and install
 
-Current public release: **v1.4.0 (build 15)**. Get the arm64 installer from the [website download section](https://zimuai.top/#download) (`Ant-Clean-Mac-1.4.0-arm64.dmg`) or [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases).
+Current public release: **v1.4.1 (build 16)**. Get **Ant-Clean-Mac-latest-arm64.dmg** from the [website](https://zimuai.top/#download) or [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases). If you are on **1.3.2**, install the DMG manually once (no in-app jump to 1.4.x).
 
 Builds are **Developer ID Application signed**, use Hardened Runtime and a secure timestamp, and are **Apple notarized**. Signing and notarization do not guarantee that software has no defects.
 
 Open the DMG, drag **Ant Clean.app** to **Applications**, and launch from Applications. Start by reviewing status, choosing a scan scope and checking results. For checksums, use the **1.4.0** line in [SHA256SUMS](https://zimuai.top/download/SHA256SUMS).
 
-SHA256 (1.4.0): `20151f65f21a6c95305bcc7be21c4799961174f3dbfd2f7bb2c5fa814f0515e7`
+SHA256 (1.4.1 / latest): `806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
 
 ## First use and permissions
 

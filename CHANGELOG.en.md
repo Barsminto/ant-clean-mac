@@ -1,6 +1,16 @@
 # Release notes
 
-Download from the [website](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg) (current public build **`Ant-Clean-Mac-1.4.0-arm64.dmg`**). This file records version changes only; it does not include the installer or source code.
+Download from the [website](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg) (current public build **1.4.1**). This file records version changes only; it does not include the installer or source code.
+
+## 1.4.1 (build 16)
+
+November 30, 2026
+
+- Fixes 1.3.x in-app download/install failing when the system purges temp folders.
+- Falls back to JSON manifest when Sparkle reports no update; unified shipping name Ant Clean.app.
+- SHA256: `806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
+
+**Note:** 1.3.2 has no Sparkle; upgrade to 1.4.x requires a one-time manual DMG from the website.
 
 ## 1.4.0 (build 15)
 
