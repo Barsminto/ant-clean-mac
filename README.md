@@ -70,15 +70,17 @@
 - 磁盘扫描界面改为分阶段展示进度，长耗时扫描时更易跟进状态。
 - 每个工具在未购买前提供 3 次免费试用。
 
-本仓库不提供源码，也不托管安装包；恢复下载后请从[官网](https://zimuai.top/)获取。
+本仓库不提供源码，也不托管安装包；请从[官网](https://zimuai.top/)下载当前正式版。
 
 ## 下载与安装
 
-安装包正在优化中，[官网](https://zimuai.top/#download) **暂时关闭下载与购买**；恢复后会在[更新日志](https://zimuai.top/releases.html)公布。
+当前正式版：**v1.4.0（build 15）**。在[官网下载区](https://zimuai.top/#download)获取 arm64 安装包（`Ant-Clean-Mac-1.4.0-arm64.dmg`），或在 [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases) 查看发行资产。
 
-此前公开发布的 arm64 安装包使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。签名和公证不等于保证软件永无缺陷。
+安装包使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。签名和公证不等于保证软件永无缺陷。
 
-恢复下载后的一般步骤：打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**，从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。需要校验下载时，可获取 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 并与对应版本比对；不要混用其他版本的校验值。
+一般步骤：打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**，从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。校验下载请使用 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 中与 **1.4.0** 对应的行。
+
+SHA256（1.4.0）：`20151f65f21a6c95305bcc7be21c4799961174f3dbfd2f7bb2c5fa814f0515e7`
 
 ## 首次使用与权限
 

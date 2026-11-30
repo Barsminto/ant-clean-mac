@@ -70,15 +70,17 @@ These match the current website captures (2026-11-29) of the **English** interfa
 - Disk scans show staged progress for long-running jobs.
 - **3 free trial uses per tool** before purchase.
 
-This repository does not contain source code or installers. When downloads reopen, use the [website](https://zimuai.top/).
+This repository does not contain source code or installers. Download the current public build from the [website](https://zimuai.top/).
 
 ## Download and install
 
-The installer is being refined; the [website](https://zimuai.top/#download) has **downloads and checkout temporarily disabled**. Reopening will be announced on the [release notes page](https://zimuai.top/releases.html).
+Current public release: **v1.4.0 (build 15)**. Get the arm64 installer from the [website download section](https://zimuai.top/#download) (`Ant-Clean-Mac-1.4.0-arm64.dmg`) or [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases).
 
-Previously published arm64 builds are **Developer ID Application signed**, use Hardened Runtime and a secure timestamp, and are **Apple notarized**. Signing and notarization do not guarantee that software has no defects.
+Builds are **Developer ID Application signed**, use Hardened Runtime and a secure timestamp, and are **Apple notarized**. Signing and notarization do not guarantee that software has no defects.
 
-When downloads return: open the DMG, drag **Ant Clean.app** to **Applications**, and launch from Applications. Start by reviewing status, choosing a scan scope and checking results. For checksums, use [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) for the matching release only.
+Open the DMG, drag **Ant Clean.app** to **Applications**, and launch from Applications. Start by reviewing status, choosing a scan scope and checking results. For checksums, use the **1.4.0** line in [SHA256SUMS](https://zimuai.top/download/SHA256SUMS).
+
+SHA256 (1.4.0): `20151f65f21a6c95305bcc7be21c4799961174f3dbfd2f7bb2c5fa814f0515e7`
 
 ## First use and permissions
 

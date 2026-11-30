@@ -1,6 +1,17 @@
 # Release notes
 
-Download from the [website](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg) (`Ant-Clean-Mac-1.3.2-arm64.dmg` is the current installer file name). This file records version changes only; it does not include the installer or source code.
+Download from the [website](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg) (current public build **`Ant-Clean-Mac-1.4.0-arm64.dmg`**). This file records version changes only; it does not include the installer or source code.
+
+## 1.4.0 (build 15)
+
+November 30, 2026
+
+- Sparkle in-app updates from the website feed.
+- License purchase and activation through Dodo Payments, up to 2 Macs per key; 3 trial uses per paid tool.
+- Disk scans show staged progress for long-running jobs.
+- Signed, notarized Developer ID build on the website. This repository does not include the installer or source code.
+
+SHA256: `20151f65f21a6c95305bcc7be21c4799961174f3dbfd2f7bb2c5fa814f0515e7`
 
 ## 1.3.2 (build 14)
 

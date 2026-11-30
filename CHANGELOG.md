@@ -1,6 +1,17 @@
 # 发行说明
 
-安装包从[官网](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg)下载（`Ant-Clean-Mac-1.3.2-arm64.dmg` 为当前正式版文件名）。这里只记录版本变化，不附带安装包，也不提供源码。
+安装包从[官网](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg)下载（当前正式版 **`Ant-Clean-Mac-1.4.0-arm64.dmg`**）。这里只记录版本变化，不附带安装包，也不提供源码。
+
+## 1.4.0（build 15）
+
+2026-11-30
+
+- 应用内更新接入 Sparkle，可从官网拉取并安装新版本。
+- 许可证通过 Dodo Payments 购买与激活，支持绑定最多 2 台 Mac；每个付费工具提供 3 次试用。
+- 磁盘扫描界面改为分阶段展示进度，长耗时扫描时更易跟进状态。
+- 安装包使用 Developer ID 签名并完成 Apple 公证，放在官网。本仓库不附带安装包或源码。
+
+SHA256：`20151f65f21a6c95305bcc7be21c4799961174f3dbfd2f7bb2c5fa814f0515e7`
 
 ## 1.3.2（build 14）
 
