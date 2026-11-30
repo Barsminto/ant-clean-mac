@@ -69,22 +69,26 @@
 - 磁盘分析、系统垃圾、应用卸载、启动项、隐私清理与进程监控等完整功能。
 - 修复旧版应用内「下载并安装」失败；统一发行包为 Ant Clean.app。
 
-本仓库不提供源码，也不托管安装包；请从[官网](https://zimuai.top/)下载当前正式版。
+本仓库不提供源码，也不托管安装包；正式版信息见[官网](https://zimuai.top/#download)与下方说明。
 
 ## 下载与安装
 
-当前正式版：**v1.4.1（build 16）**。在[官网下载区](https://zimuai.top/#download)获取 **Ant-Clean-Mac-latest-arm64.dmg**，或在 [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases) 查看发行资产。若你仍在 **1.3.x 或更早版本**，请从官网下载 DMG **手动覆盖安装一次**（无法应用内直接升级）。
+当前正式版：**v1.4.1（build 16）** — **首个公开商业发行版**。自 1.4.1 起，官网**不再提供直链 DMG**；公开安装包仅经 **Sparkle**（[appcast.xml](https://zimuai.top/download/appcast.xml) → `download/sparkle-releases/`）向**已安装**客户端分发。在应用内使用 **检查更新**（⌘ 菜单）获取 1.4.1。
+
+- **全新用户**：购买后请查收 Dodo 结账邮件中的安装说明（或联系维护者获取首次安装链）。
+- **内部测试版（1.3.x 等）用户**：在 Ant Clean 中 **检查更新** 即可通过 Sparkle 安装 1.4.1，无需官网直链。
+- **校验**：见 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 中 1.4.1 行（`Ant-Clean-Mac-1.4.1-arm64.dmg`）。
 
 安装包使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。签名和公证不等于保证软件永无缺陷。
 
-一般步骤：打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**，从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。校验下载请使用 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 中与 **1.4.1** 对应的行。
+首次安装（获得 DMG 后）：打开 DMG，将 **Ant Clean.app** 拖到 **Applications（应用程序）**，从应用程序文件夹启动。首次使用先查看状态、选择扫描范围，再审核结果。
 
-SHA256（1.4.1 / latest）：`806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
+SHA256（1.4.1）：`806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
 
 ## 首次使用与权限
 
 - 在设置中选择中文或英文、调整监控采样间隔。
-- 文件扫描和清理按所选范围在本机进行。每个工具可先**免费试用 3 次**；购买许可证后在应用内激活。许可证通过 [Dodo Payments](https://zimuai.top/#pricing) 买断，**$18.88 USD**，授权最多 **2 台 Mac**，含后续免费功能更新（官网购买入口与官网下载同步开放/关闭）。
+- 文件扫描和清理按所选范围在本机进行。每个工具可先**免费试用 3 次**；购买许可证后在应用内激活。许可证通过 [Dodo Payments](https://zimuai.top/#pricing) 买断，**$18.88 USD**，授权最多 **2 台 Mac**，含后续免费功能更新。
 - 某些目录受 macOS 文件访问权限限制；只在了解用途时授予必要权限。权限不足可能导致结果不完整，不表示文件不存在。
 - 系统级启动项操作可能弹出 macOS 管理员授权提示，请先核对操作。不要向反馈区提供管理员密码。
 
@@ -123,7 +127,7 @@ SHA256（1.4.1 / latest）：`806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1
 - **授权**：最多 2 台 Mac；含后续免费功能更新
 - **试用**：每个工具购买前可免费试用 3 次
 - **结账**：通过 Dodo Payments 安全支付，付款后在应用内激活
-- **状态**：安装包完善期间，官网可能暂时关闭下载与购买；恢复后以官网为准
+- **状态**：官网不提供直链下载；购买入口以定价页为准，首次安装见上文「下载与安装」
 
 版本变化见 [官网更新日志](https://zimuai.top/releases.html) 与本仓库 [CHANGELOG.md](CHANGELOG.md)。欢迎 Star、分享或在 [GitHub Issues](https://github.com/Barsminto/ant-clean-mac/issues) 提出建议。
 

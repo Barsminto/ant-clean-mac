@@ -69,17 +69,21 @@ These match the current website captures (2026-11-29) of the **English** interfa
 - Full cleanup, app management, startup and process tooling.
 - Fixes legacy in-app install failures; unified shipping name Ant Clean.app.
 
-This repository does not contain source code or installers. Download the current public build from the [website](https://zimuai.top/).
+This repository does not contain source code or installers. See the [website download section](https://zimuai.top/#download) for the current public release.
 
 ## Download and install
 
-Current public release: **v1.4.1 (build 16)**. Get **Ant-Clean-Mac-latest-arm64.dmg** from the [website](https://zimuai.top/#download) or [GitHub Releases](https://github.com/Barsminto/ant-clean-mac/releases). If you are on **1.3.x or older**, download the DMG from the website and **install manually once** (no direct in-app upgrade).
+Current public release: **v1.4.1 (build 16)** — **first public commercial release**. Starting with 1.4.1, the website **does not offer a direct DMG link**. Public installers are delivered only through **Sparkle** ([appcast.xml](https://zimuai.top/download/appcast.xml) → `download/sparkle-releases/`) to **already installed** clients. Use **Check for Updates** (⌘ menu) in the app to get 1.4.1.
+
+- **New customers**: follow the install instructions in your Dodo checkout email (or contact the maintainer for a first-install link).
+- **Internal beta (1.3.x, etc.)**: use **Check for Updates** in Ant Clean — Sparkle installs 1.4.1 without a website DMG.
+- **Checksum**: see the 1.4.1 line in [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) (`Ant-Clean-Mac-1.4.1-arm64.dmg`).
 
 Builds are **Developer ID Application signed**, use Hardened Runtime and a secure timestamp, and are **Apple notarized**. Signing and notarization do not guarantee that software has no defects.
 
-Open the DMG, drag **Ant Clean.app** to **Applications**, and launch from Applications. Start by reviewing status, choosing a scan scope and checking results. For checksums, use the **1.4.1** line in [SHA256SUMS](https://zimuai.top/download/SHA256SUMS).
+After you obtain a DMG: open it, drag **Ant Clean.app** to **Applications**, and launch from Applications. Start by reviewing status, choosing a scan scope and checking results.
 
-SHA256 (1.4.1 / latest): `806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
+SHA256 (1.4.1): `806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
 
 ## First use and permissions
 
@@ -123,7 +127,7 @@ Do not post personal files, usernames/private paths, tokens, license keys, full 
 - **Coverage**: up to 2 Macs; free feature updates included
 - **Trial**: 3 uses per tool before purchase
 - **Checkout**: Dodo Payments; activate in the app after payment
-- **Status**: downloads and checkout may be disabled on the website while the installer is refined
+- **Status**: no direct website download; checkout is on the pricing page — first install per section above
 
 See [website release notes](https://zimuai.top/releases.html) and this repo’s [CHANGELOG.en.md](CHANGELOG.en.md) for version history. Stars, shares and [GitHub Issues](https://github.com/Barsminto/ant-clean-mac/issues) are always welcome.
 
