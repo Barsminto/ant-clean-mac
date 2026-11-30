@@ -73,10 +73,10 @@
 
 ## 下载与安装
 
-当前正式版：**v1.4.1（build 16）** — **首个公开商业发行版**。自 1.4.1 起，官网**不再提供直链 DMG**；公开安装包仅经 **Sparkle**（[appcast.xml](https://zimuai.top/download/appcast.xml) → `download/sparkle-releases/`）向**已安装**客户端分发。在应用内使用 **检查更新**（⌘ 菜单）获取 1.4.1。
+当前正式版：**v1.4.1（build 16）** — **首个公开商业发行版**。[官网](https://zimuai.top/#download)提供**当前正式版**安装包（[latest-arm64.dmg](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg)）；**历史旧版**安装包（1.0–1.4.0 等）不再提供下载。已安装用户可通过应用内 **检查更新**（Sparkle，[appcast.xml](https://zimuai.top/download/appcast.xml)）获取增量更新。
 
-- **全新用户**：购买后请查收 Dodo 结账邮件中的安装说明（或联系维护者获取首次安装链）。
-- **内部测试版（1.3.x 等）用户**：在 Ant Clean 中 **检查更新** 即可通过 Sparkle 安装 1.4.1，无需官网直链。
+- **全新用户**：从官网下载安装，或在购买后按结账邮件说明操作。
+- **内部测试版（1.3.x 等）用户**：可在 Ant Clean 中 **检查更新** 通过 Sparkle 升级到 1.4.1，也可直接安装官网 current 版覆盖。
 - **校验**：见 [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) 中 1.4.1 行（`Ant-Clean-Mac-1.4.1-arm64.dmg`）。
 
 安装包使用 **Developer ID Application** 签名，启用 Hardened Runtime 与安全时间戳，并已通过 **Apple 公证**。签名和公证不等于保证软件永无缺陷。
@@ -127,7 +127,7 @@ SHA256（1.4.1）：`806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f
 - **授权**：最多 2 台 Mac；含后续免费功能更新
 - **试用**：每个工具购买前可免费试用 3 次
 - **结账**：通过 Dodo Payments 安全支付，付款后在应用内激活
-- **状态**：官网不提供直链下载；购买入口以定价页为准，首次安装见上文「下载与安装」
+- **状态**：官网提供当前版下载；购买入口见[定价页](https://zimuai.top/#pricing)
 
 版本变化见 [官网更新日志](https://zimuai.top/releases.html) 与本仓库 [CHANGELOG.md](CHANGELOG.md)。欢迎 Star、分享或在 [GitHub Issues](https://github.com/Barsminto/ant-clean-mac/issues) 提出建议。
 

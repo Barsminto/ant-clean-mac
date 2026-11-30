@@ -73,10 +73,10 @@ This repository does not contain source code or installers. See the [website dow
 
 ## Download and install
 
-Current public release: **v1.4.1 (build 16)** — **first public commercial release**. Starting with 1.4.1, the website **does not offer a direct DMG link**. Public installers are delivered only through **Sparkle** ([appcast.xml](https://zimuai.top/download/appcast.xml) → `download/sparkle-releases/`) to **already installed** clients. Use **Check for Updates** (⌘ menu) in the app to get 1.4.1.
+Current public release: **v1.4.1 (build 16)** — **first public commercial release**. The [website](https://zimuai.top/#download) offers the **current public** installer ([latest-arm64.dmg](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg)); **older builds** (1.0–1.4.0, etc.) are no longer available. Installed clients can use in-app **Check for Updates** (Sparkle, [appcast.xml](https://zimuai.top/download/appcast.xml)) for incremental updates.
 
-- **New customers**: follow the install instructions in your Dodo checkout email (or contact the maintainer for a first-install link).
-- **Internal beta (1.3.x, etc.)**: use **Check for Updates** in Ant Clean — Sparkle installs 1.4.1 without a website DMG.
+- **New customers**: download from the website, or follow Dodo checkout email instructions after purchase.
+- **Internal beta (1.3.x, etc.)**: use **Check for Updates** in Ant Clean, or install the current website build over your existing copy.
 - **Checksum**: see the 1.4.1 line in [SHA256SUMS](https://zimuai.top/download/SHA256SUMS) (`Ant-Clean-Mac-1.4.1-arm64.dmg`).
 
 Builds are **Developer ID Application signed**, use Hardened Runtime and a secure timestamp, and are **Apple notarized**. Signing and notarization do not guarantee that software has no defects.
@@ -127,7 +127,7 @@ Do not post personal files, usernames/private paths, tokens, license keys, full 
 - **Coverage**: up to 2 Macs; free feature updates included
 - **Trial**: 3 uses per tool before purchase
 - **Checkout**: Dodo Payments; activate in the app after payment
-- **Status**: no direct website download; checkout is on the pricing page — first install per section above
+- **Status**: current public build is on the website; checkout is on the [pricing page](https://zimuai.top/#pricing)
 
 See [website release notes](https://zimuai.top/releases.html) and this repo’s [CHANGELOG.en.md](CHANGELOG.en.md) for version history. Stars, shares and [GitHub Issues](https://github.com/Barsminto/ant-clean-mac/issues) are always welcome.
 

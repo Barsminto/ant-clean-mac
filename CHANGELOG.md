@@ -9,9 +9,9 @@
 2026-11-30
 
 - Apple Silicon（arm64）macOS 清理、应用管理与进程监控。
-- **官网关闭直链 DMG**；公开安装包仅经 **Sparkle**（appcast → `sparkle-releases/`）向已安装客户端分发。
-- 应用内更新以 Sparkle 为主；JSON 清单仅报告版本（无直链 url）。许可证通过 Dodo Payments 购买与激活（最多 2 台 Mac，每工具 3 次试用）。
+- 官网提供**当前正式版**下载（`latest-arm64.dmg`）；**历史旧版**安装包不再提供。
+- 已安装用户经 **Sparkle**（appcast → `sparkle-releases/`）增量更新；JSON 清单含版本与官网 latest 地址。许可证通过 Dodo Payments 购买与激活（最多 2 台 Mac，每工具 3 次试用）。
 - 修复 1.3.x 应用内「下载并安装」因临时目录被清理导致失败；统一发行包为 Ant Clean.app。
 - 安装包使用 Developer ID 签名并完成 Apple 公证。SHA256：`806f47d365244d153ad3120c194ef3b21e20128f1fd35598e1ad1c8a60f38ccd`
 
-**说明**：持有内部测试版（1.3.x 等）的用户请在应用内 **检查更新** 获取 1.4.1。全新用户请通过购买后邮件说明或维护者渠道获取首次安装包。
+**说明**：全新用户从[官网下载](https://zimuai.top/download/Ant-Clean-Mac-latest-arm64.dmg)安装；内部测试版（1.3.x 等）可在应用内 **检查更新** 或安装官网 current 版。
