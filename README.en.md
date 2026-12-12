@@ -4,7 +4,7 @@
 
 Understand what takes up space before deciding what to remove. Ant Clean Mac brings cleanup, app management and process monitoring to Apple Silicon Macs.
 
-[Website](https://zimuai.top/) · [Pricing](https://zimuai.top/#pricing) · [What's new](https://zimuai.top/releases.html) · [Release notes](CHANGELOG.en.md) · [Report an issue](https://github.com/Barsminto/ant-clean-mac/issues)
+[Website](https://zimuai.top/) · [Download](https://zimuai.top/#download) · [Pricing](https://zimuai.top/#pricing) · [What's new](https://zimuai.top/releases.html) · [Release notes](CHANGELOG.en.md) · [Report an issue](https://github.com/Barsminto/ant-clean-mac/issues)
 
 ## When it helps
 
@@ -12,6 +12,12 @@ Understand what takes up space before deciding what to remove. Ant Clean Mac bri
 - Sort an expanding app collection by size or usage information and inspect related files.
 - Manage startup items or investigate resource-heavy processes and port connections.
 - Review results locally and choose a cleanup scope rather than deleting blindly.
+
+## Conversational cleanup (development preview)
+
+The [website preview](https://zimuai.top/#preview) shows a three-column workspace: ask in chat, then review storage charts, candidate folders and the cleanup plan on the right. Local scans are the default; connecting your own model is optional. Scanning never moves files. Select and confirm before moving folders. Restore Items applies only to folders the assistant moved to Trash and that are still there.
+
+The preview does not imply these features are available in the public installer. Check the [official release notes](https://zimuai.top/releases.html) for available versions. [Privacy policy](https://zimuai.top/privacy/) · [Terms of use](https://zimuai.top/terms/)
 
 ## Features
 
@@ -59,7 +65,7 @@ These match the current website captures (2026-11-29) of the **English** interfa
 
 - Apple Silicon (M series), **arm64 only; Intel Macs are not supported**.
 - macOS 15 or later.
-- Current public release: **1.4.1 (build 16)** — **first public commercial release**. The interface supports Simplified Chinese and English. The sidebar shows the version and in-app updates can fetch newer builds from the website. See [CHANGELOG.en.md](CHANGELOG.en.md) and the [website release notes](https://zimuai.top/releases.html).
+- The app supports Simplified Chinese and English. Check the [official download page](https://zimuai.top/#download) or the app for the current public version.
 
 ## Release notes
 

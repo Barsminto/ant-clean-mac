@@ -4,7 +4,7 @@
 
 看清占用，再决定清理什么。Ant Clean Mac 是面向 Apple Silicon 的 macOS 清理、应用管理与进程监控工具。
 
-[官方网站](https://zimuai.top/) · [定价](https://zimuai.top/#pricing) · [更新日志](https://zimuai.top/releases.html) · [发行说明](CHANGELOG.md) · [反馈问题](https://github.com/Barsminto/ant-clean-mac/issues)
+[官方网站](https://zimuai.top/) · [下载正式版](https://zimuai.top/#download) · [定价](https://zimuai.top/#pricing) · [更新日志](https://zimuai.top/releases.html) · [发行说明](CHANGELOG.md) · [反馈问题](https://github.com/Barsminto/ant-clean-mac/issues)
 
 ## 适合什么场景
 
@@ -12,6 +12,12 @@
 - 应用越装越多，需要按体积或使用记录整理，并检查关联文件。
 - 开机启动项难以管理，或需要了解高占用进程与端口连接。
 - 希望在本机查看扫描结果，自己选择清理范围，而不是盲目一键删除。
+
+## 对话式清理助手（开发预览）
+
+[官网预览](https://zimuai.top/#preview)展示了新的三栏工作台：中间提问，右侧查看磁盘图表、候选目录和清理计划。默认走本机扫描；可选连接自选模型。扫描不会移动文件，候选目录需手动勾选并确认。「恢复清理项」仅针对助手移到废纸篓、且未被清空的项目。
+
+这部分是开发预览，不代表当前公开安装包已提供这些功能。可安装版本和兼容性见[官网更新日志](https://zimuai.top/releases.html)。[隐私政策](https://zimuai.top/privacy/) · [使用条款](https://zimuai.top/terms/)
 
 ## 功能一览
 
@@ -38,7 +44,7 @@
 
 ## 真实界面
 
-以下为官网当前展示的客户端中文界面实拍（2026-11-29）。指标仅为拍摄时状态。
+以下为客户端中文界面实拍（2026-11-29）。指标仅为拍摄时状态。
 
 ![系统总览：可用空间、CPU 与内存状态，以及工具入口](https://zimuai.top/assets/app-dashboard-20261129.webp)
 
@@ -59,7 +65,7 @@
 
 - Apple Silicon（M 系列），仅提供 arm64 安装包；**不支持 Intel Mac**。
 - macOS 15 或更新版本。
-- 当前正式版本：**1.4.1（build 16）** — **首个公开商业发行版**。界面支持简体中文和 English。侧边栏底部显示版本；有更高正式版时可以在应用内检查更新或打开官网。版本记录见 [发行说明](CHANGELOG.md) 与[官网更新日志](https://zimuai.top/releases.html)。
+- 客户端支持简体中文和 English。当前可下载版本以[官网下载页](https://zimuai.top/#download)为准，也可在客户端检查更新。版本记录见 [发行说明](CHANGELOG.md) 与[官网更新日志](https://zimuai.top/releases.html)。
 
 ## 发行说明
 
