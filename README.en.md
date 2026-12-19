@@ -2,11 +2,11 @@
 <h1 align="center">Ant Clean</h1>
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 <p align="center">See what takes up space on your Mac. Choose what to remove.</p>
-<p align="center"><a href="https://zimuai.top/">Download</a> · <a href="CHANGELOG.en.md">Release notes</a> · <a href="#support-development">Support development</a> · <a href="https://github.com/Barsminto/ant-clean-mac/issues">Report an issue</a></p>
+<p align="center"><a href="https://zimuai.top/">Download</a> · <a href="CHANGELOG.en.md">Release Notes</a> · <a href="#support-development">Support development</a> · <a href="https://github.com/Barsminto/ant-clean-mac/issues">Report an issue</a></p>
 
 ## Ant Clean 2.0.0
 
-For Apple Silicon Macs running macOS 15 or later. **All features in 2.0.0 are free. No account, activation or subscription required.** Check the download version on the website before installing. Older releases may have different features and licensing terms.
+For Apple Silicon Macs running macOS 15 or later. **All features in 2.0.0 are free. No account, activation or subscription required.**
 
 | Tool | What you can do |
 | :--- | :--- |

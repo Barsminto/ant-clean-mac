@@ -1,4 +1,4 @@
-# Release notes
+# Release Notes
 
 [Back to README](README.en.md) · [简体中文](CHANGELOG.md)
 

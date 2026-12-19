@@ -1,4 +1,4 @@
-# 更新日志
+# 版本记录
 
 [返回首页](README.md) · [English](CHANGELOG.en.md)
 

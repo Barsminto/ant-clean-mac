@@ -2,11 +2,11 @@
 <h1 align="center">Ant Clean</h1>
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 <p align="center">看清 Mac 空间都花在哪，再决定清理什么。</p>
-<p align="center"><a href="https://zimuai.top/">官网下载</a> · <a href="CHANGELOG.md">更新日志</a> · <a href="#赞赏支持">赞赏支持</a> · <a href="https://github.com/Barsminto/ant-clean-mac/issues">问题反馈</a></p>
+<p align="center"><a href="https://zimuai.top/">官网下载</a> · <a href="CHANGELOG.md">版本记录</a> · <a href="#赞赏支持">赞赏支持</a> · <a href="https://github.com/Barsminto/ant-clean-mac/issues">问题反馈</a></p>
 
 ## Ant Clean 2.0.0
 
-面向 Apple Silicon Mac，支持 macOS 15 及以上版本。**2.0.0 全部功能免费，无需注册、激活或订阅。** 安装前请核对官网标注的下载版本，旧版功能和授权方式可能不同。
+面向 Apple Silicon Mac，支持 macOS 15 及以上版本。**2.0.0 全部功能免费，无需注册、激活或订阅。**
 
 | 工具 | 用法 |
 | :--- | :--- |
